@@ -49,7 +49,7 @@ for most often.
 | `sharedServices` | `[]` | Fleet-wide Services that load-balance a port across multiple nodes. |
 | `image.registry` | `docker.io` | Image registry prefix. |
 | `image.repository` | `tenzir/tenzir` | Image repository. |
-| `image.tag` | `latest` | Override with a pinned version for production deployments. |
+| `image.tag` | `v6` | Tracks the newest Tenzir v6 release. Tenzir v7 no longer ships `tenzir-node`, so don't use `latest` or a v7 tag. Override with a pinned version (e.g. `v6.23.4`) for production deployments. |
 | `containerSecurityContext` | hardened defaults | See the [Helm chart explanation](https://docs.tenzir.com/explanations/node/helm-chart#harden-the-deployment). |
 | `networkPolicy.enabled` | `false` | When `true`, renders a NetworkPolicy across the node pods. |
 | `podDisruptionBudget` | `{}` | Set `minAvailable` or `maxUnavailable` to render a PDB. |

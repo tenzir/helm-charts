@@ -5,11 +5,12 @@ image:
   # `repository` against (e.g. Docker Hub).
   registry: docker.io
   repository: tenzir/tenzir
-  # `latest` tracks the newest Tenzir release. Production deployments
-  # should pin a specific tag here (e.g. `v6.2.0`) so upgrades are an
-  # explicit, reviewable change rather than an implicit re-pull. See the
-  # README's "Pinning the image" section.
-  tag: latest
+  # `v6` tracks the newest Tenzir v6 release. This chart runs `tenzir-node`,
+  # which Tenzir v7 no longer ships, so do not use `latest` or a v7 tag.
+  # Production deployments should pin a specific tag here (e.g. `v6.23.4`)
+  # so upgrades are an explicit, reviewable change rather than an implicit
+  # re-pull.
+  tag: v6
   pullPolicy: Always
 
 imagePullSecrets: []
